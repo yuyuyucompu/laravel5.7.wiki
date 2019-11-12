@@ -1,0 +1,4 @@
+Welcome to the laravel5.7 wiki!
+git clone https://github.com/yuyuyucompu/laravel5.7.git
+composer install 
+public/
